@@ -167,7 +167,7 @@ S.role=(data&&data.role)||"contributor";S.rev=S.role==="admin"||S.role==="review
 try{await loadAll()}catch(e){console.error(e)}
 $("#auth").hidden=true;$("#app").hidden=false;render()}
 sb.auth.onAuthStateChange((ev,s)=>{if(ev==="TOKEN_REFRESHED"||(ev==="SIGNED_IN"&&S.user&&s&&S.user.id===s.user.id))return;setTimeout(()=>boot(s),0)});
-$("#go").onclick=async()=>{const em=$("#em").value.trim();if(!em)return;$("#amsg").textContent="Sending…";const {error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:false,emailRedirectTo:location.origin}});$("#amsg").textContent=error?"Could not send the link. Check that this email has been invited.":"Check your inbox for the sign-in link."};
+$("#go").onclick=async()=>{const em=$("#em").value.trim();if(!em)return;$("#amsg").textContent="Sending…";const {error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:false,emailRedirectTo:location.origin}});$("#amsg").textContent=error?"Could not send the link. Supabase says: "+(error.message||"unknown error"):"Check your inbox for the sign-in link."};
 </script>
 </body>
 </html>
