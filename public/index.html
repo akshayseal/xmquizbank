@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XM Question Bank</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#eef1f4;--panel:#fff;--ink:#1b1f2a;--mute:#5d6676;--line:#d5dbe3;--acc:#0f766e;--acc-ink:#fff;--warn:#9a5b00;--warn-bg:#fdf1d8;--ok-bg:#d9f0ea;--ver-bg:#e3e8f7;--bad-bg:#f8dcdc;--bad:#9b1c1c}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#12161d;--panel:#1a2029;--ink:#e8ebf0;--mute:#9aa4b3;--line:#2c3542;--acc:#4fc3b5;--acc-ink:#0b1412;--warn:#f0b955;--warn-bg:#3a2f14;--ok-bg:#16332e;--ver-bg:#232b45;--bad-bg:#3d1c1c;--bad:#f1a3a3}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+h1{font:600 26px/1.1 Newsreader,Georgia,serif;margin:0}
+header p{margin:2px 0 0;color:var(--mute);font-size:13px}
+.layout{display:grid;grid-template-columns:210px 1fr;gap:20px;padding:20px;max-width:1100px;margin:0 auto}
+nav{display:flex;flex-direction:column;gap:2px}
+nav button{display:flex;justify-content:space-between;text-align:left;background:none;border:0;border-radius:4px;padding:7px 10px;color:var(--ink);font:inherit;cursor:pointer}
+nav button:hover{background:var(--panel)}nav button.on{background:var(--ink);color:var(--bg)}nav small{opacity:.65}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:7px 9px;width:100%}
+.bar input{flex:1 1 180px;width:auto}.bar select{width:auto}
+textarea{resize:vertical;min-height:64px}
+.btn{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px;padding:7px 12px;cursor:pointer}
+.btn:hover{border-color:var(--ink)}.btn:disabled{opacity:.5;cursor:wait}
+.btn.pri{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);font-weight:500}
+.btn.sm{padding:3px 9px;font-size:13px}.btn.on{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px;font-size:12px;color:var(--mute)}
+.tag{border-radius:99px;padding:1px 9px;border:1px solid var(--line);font-size:12px}
+.tag.fmt{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tag.Verified,.tag.v-flag{background:var(--ver-bg)}.tag.Approved,.tag.v-pass{background:var(--ok-bg)}
+.tag.warn,.tag.v-flag{background:var(--warn-bg);color:var(--warn);border-color:transparent}
+.tag.v-fail{background:var(--bad-bg);color:var(--bad);border-color:transparent}
+.q{font:400 18px/1.45 Newsreader,Georgia,serif;margin:0 0 6px;white-space:pre-wrap}
+.ans{margin:0 0 10px;font-weight:700}.ans span{font-weight:400;color:var(--mute)}
+.opts{margin:0 0 6px;padding-left:20px;font-family:Newsreader,Georgia,serif;font-size:16px}
+.act{display:flex;flex-wrap:wrap;gap:6px}
+.ed{background:var(--panel);border:2px solid var(--ink);border-radius:6px;padding:16px;margin-bottom:16px}
+.ed h2{font:600 20px Newsreader,Georgia,serif;margin:0 0 12px}
+.row{margin-bottom:10px}.row label{display:block;font-size:13px;font-weight:500;margin-bottom:3px}.row small{color:var(--mute);font-weight:400}
+.two{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.empty{color:var(--mute);padding:30px 0;text-align:center}
+.note{font-size:13px;color:var(--mute);margin:0 0 12px}.err{color:var(--bad);font-size:14px}
+.login{max-width:380px;margin:12vh auto;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:24px}
+.tabs{display:flex;gap:6px}
+.angle{display:block;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.angle input{width:auto;margin-right:8px}
+@media (max-width:760px){.layout{grid-template-columns:1fr;padding:14px}nav{flex-direction:row;overflow-x:auto;padding-bottom:6px}nav button{white-space:nowrap;gap:8px}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="login" id="auth" hidden>
+<h1>XM Question Bank</h1>
+<p class="note">Sign in with your invited email. We will send you a one-time link.</p>
+<div class="row"><label for="em">Email</label><input id="em" type="email" autocomplete="email"></div>
+<button class="btn pri" id="go">Email me a sign-in link</button>
+<p class="note" id="amsg" style="margin-top:10px"></p>
+</div>
+<div id="app" hidden>
+<header>
+<div><h1>Question bank</h1><p id="sub"></p></div>
+<div class="act">
+<div class="tabs"><button class="btn on" data-a="tab" data-id="bank">Bank</button><button class="btn" data-a="tab" data-id="gen">Generate</button></div>
+<button class="btn" data-a="export" id="bExp" hidden>Export</button><button class="btn" data-a="import" id="bImp" hidden>Import</button>
+<button class="btn pri" data-a="new">New question</button><button class="btn" data-a="out">Sign out</button>
+</div>
+</header>
+<div class="layout">
+<nav id="nav" aria-label="Formats"></nav>
+<main>
+<div id="ed"></div>
+<section id="gen" hidden></section>
+<section id="bank">
+<div class="bar">
+<input id="qs" type="search" placeholder="Search questions, answers, topics" aria-label="Search">
+<select id="st" aria-label="Status"><option value="">Any status</option><option>Draft</option><option>Verified</option><option>Approved</option></select>
+<select id="df" aria-label="Difficulty"><option value="">Any difficulty</option><option>Easy</option><option>Medium</option><option>Hard</option></select>
+</div>
+<div id="list"></div>
+</section>
+</main>
+</div>
+</div>
+<script type="module">
+import {createClient} from "https://esm.sh/@supabase/supabase-js@2.45.4";
+import {SUPABASE_URL,SUPABASE_ANON_KEY} from "./config.js";
+const sb=createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+const L=s=>(s||"").split("\n").map(x=>x.trim()).filter(Boolean);
+const E=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=s=>document.querySelector(s);
+const ST=["Draft","Verified","Approved"];
+const F={
+mcq:{n:"MCQ (written)",f:[["q","Question","area"],["opts","Options","lines",0,"4 lines, one per option"],["ans","Correct option","text",0,"Must match an option exactly"]]},
+short:{n:"One or two words (written)",f:[["q","Question","area"],["ans","Answer","text"],["alt","Also accept","text",1]]},
+match:{n:"Match the column",f:[["q","Instruction","text",1],["pairs","Pairs","lines",0,"6 lines, written as Clue = Column B answer"],["decoys","Extra options (decoys)","lines",1,"Wrong options shown in Column B"]]},
+pounce:{n:"Pounce",f:[["q","Question","area"],["ans","Answer","text"],["alt","Also accept","text",1]]},
+powered:{n:"Powered buzzer",f:[["c1","Clue 1 (+8 / −4)","area"],["c2","Clue 2 (+6 / −3)","area"],["c3","Clue 3 (+4 / −2)","area"],["ans","Answer","text"],["alt","Accept / prompt","text",1]]},
+normal:{n:"Normal buzzer",f:[["q","Question","area"],["ans","Answer","text"],["alt","Accept / prompt","text",1]]},
+connect:{n:"Connect (images)",f:[["items","Images or clues","lines",0,"3 to 5 lines: describe or link each image"],["ans","Common theme","text"],["alt","Also accept","text",1]]},
+wipeout:{n:"Wipeout",f:[["theme","Team theme","text"],["yes","Correct options","lines",0,"5 lines"],["no","Incorrect options","lines",0,"4 lines"]]}
+};
+const S={items:[],user:null,role:"",rev:false,fmt:"all",tab:"bank",edit:null,io:null,del:null,
+gen:{mode:"brief",fmt:"normal",topic:"",count:3,df:"Medium",audience:"",extra:"",url:"",angle:"",angles:null,out:[],busy:"",err:""}};
+async function api(p,b){const {data:{session}}=await sb.auth.getSession();const r=await fetch(p,{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+session.access_token},body:JSON.stringify(b)});const d=await r.json().catch(()=>({error:"Unexpected response from the server"}));if(!r.ok)throw new Error(d.error||"Request failed");return d}
+function check(q){const f=q.f,p=[];
+for(const [k,l,t,o] of F[q.fmt].f)if(!o&&!String(f[k]||"").trim())p.push(l+" is empty");
+if(p.length)return p;
+if(q.fmt==="mcq"){const o=L(f.opts);if(o.length!==4)p.push("Needs exactly 4 options");if(!o.includes(f.ans.trim()))p.push("Answer doesn’t match an option")}
+if(q.fmt==="wipeout"){if(L(f.yes).length!==5)p.push("Needs 5 correct options");if(L(f.no).length!==4)p.push("Needs 4 incorrect options")}
+if(q.fmt==="match"){const a=L(f.pairs);if(a.length!==6||a.some(x=>!x.includes("=")))p.push("Needs 6 pairs written as Clue = Answer")}
+if(q.fmt==="connect"){const n=L(f.items).length;if(n<3||n>5)p.push("Needs 3 to 5 images or clues")}
+return p}
+const al=f=>f.alt?` <span>(${E(f.alt)})</span>`:"";
+function body(q){const f=q.f;
+if(q.fmt==="mcq")return `<p class="q">${E(f.q)}</p><ol class="opts" type="A">${L(f.opts).map(o=>`<li>${E(o)}</li>`).join("")}</ol><p class="ans">${E(f.ans)}</p>`;
+if(q.fmt==="powered")return [f.c1,f.c2,f.c3].map((c,i)=>`<p class="q"><span class="tag">${["+8/−4","+6/−3","+4/−2"][i]}</span> ${E(c)}</p>`).join("")+`<p class="ans">${E(f.ans)}${al(f)}</p>`;
+if(q.fmt==="wipeout")return `<p class="q">${E(f.theme)}</p><p class="ans"><span>Correct:</span> ${L(f.yes).map(E).join(", ")}<br><span>Incorrect:</span> ${L(f.no).map(E).join(", ")}</p>`;
+if(q.fmt==="match")return `<p class="q">${E(f.q||"Match the following")}</p><ol class="opts">${L(f.pairs).map(x=>`<li>${E(x)}</li>`).join("")}</ol>${f.decoys?`<p class="ans"><span>Decoys:</span> ${L(f.decoys).map(E).join(", ")}</p>`:""}`;
+if(q.fmt==="connect")return `<ol class="opts">${L(f.items).map(x=>`<li>${E(x)}</li>`).join("")}</ol><p class="ans">${E(f.ans)}${al(f)}</p>`;
+return `<p class="q">${E(f.q)}</p><p class="ans">${E(f.ans)}${al(f)}</p>`}
+const mayEdit=q=>S.rev||(q.created_by===S.user.id&&q.st==="Draft");
+function card(q){const p=check(q),i=ST.indexOf(q.st),nx=ST[(i+1)%3],v=q.verdict;
+const src=(v&&v.sources||[]).filter(u=>/^https:\/\//.test(u)).slice(0,3).map((u,n)=>`<a href="${E(u)}" target="_blank" rel="noopener">source ${n+1}</a>`).join(" · ");
+return `<article class="card"><div class="meta"><span class="tag fmt">${E(F[q.fmt].n)}</span><span class="tag ${q.st}">${q.st}</span>${v?`<span class="tag v-${E(v.verdict)}">AI check: ${E(v.verdict)}</span>`:""}${p.length?`<span class="tag warn">${E(p[0])}</span>`:""}<span>${E(q.topic)||"No topic"} · ${E(q.df)}${q.src?" · "+E(q.src):""}</span></div>${body(q)}${q.notes?`<p class="note">${E(q.notes)}</p>`:""}${v&&(v.issues&&v.issues.length||v.fix)?`<p class="note">${(v.issues||[]).map(E).join(" · ")}${v.fix?` Suggested fix: ${E(v.fix)}`:""} ${src}</p>`:""}<div class="act">${S.rev?`<button class="btn sm" data-a="adv" data-id="${q.id}">${i===2?"Back to draft":"Mark "+nx.toLowerCase()}</button><button class="btn sm" data-a="verify" data-id="${q.id}" ${q._busy?"disabled":""}>${q._busy?"Checking…":"AI verify"}</button>`:""}${mayEdit(q)?`<button class="btn sm" data-a="edit" data-id="${q.id}">Edit</button><button class="btn sm" data-a="del" data-id="${q.id}">${S.del===q.id?"Sure? Delete":"Delete"}</button>`:""}</div></article>`}
+function render(){
+const qs=$("#qs").value.toLowerCase(),st=$("#st").value,df=$("#df").value;
+const a=S.items.filter(q=>(S.fmt==="all"||q.fmt===S.fmt)&&(!st||q.st===st)&&(!df||q.df===df)&&(!qs||JSON.stringify([q.f,q.topic,q.src]).toLowerCase().includes(qs)));
+$("#list").innerHTML=a.length?a.slice(0,300).map(card).join("")+(a.length>300?`<p class="empty">Showing the first 300 of ${a.length}. Narrow the filters to see the rest.</p>`:""):`<p class="empty">No questions match.</p>`;
+const c=k=>S.items.filter(q=>q.fmt===k).length;
+$("#nav").innerHTML=`<button data-a="fmt" data-id="all" class="${S.fmt==="all"?"on":""}">All formats<small>${S.items.length}</small></button>`+Object.keys(F).map(k=>`<button data-a="fmt" data-id="${k}" class="${S.fmt===k?"on":""}">${F[k].n}<small>${c(k)}</small></button>`).join("");
+$("#sub").textContent=`${S.items.length} questions, ${S.items.filter(q=>q.st==="Approved").length} approved · ${S.user.email} (${S.role})`;
+$("#bank").hidden=S.tab!=="bank";$("#gen").hidden=S.tab!=="gen";
+document.querySelectorAll(".tabs .btn").forEach(b=>b.classList.toggle("on",b.dataset.id===S.tab));
+$("#bExp").hidden=$("#bImp").hidden=!S.rev;
+editor();if(S.tab==="gen")genPanel()}
+function editor(){const el=$("#ed");
+if(S.io){const ex=S.io==="export";el.innerHTML=`<div class="ed"><h2>${ex?"Export":"Import"}</h2><p class="note">${ex?"Copy this JSON as a backup.":"Choose a JSON file exported from this app (or the starter file) and add it to the bank."}</p>${ex?"":`<input type="file" id="fl" accept=".json,application/json" style="margin-bottom:8px" aria-label="Choose an import file">`}<textarea id="io" rows="8" ${ex?"readonly":""}>${ex?E(JSON.stringify(S.items.map(({id,fmt,f,topic,df,st,src,notes})=>({id,fmt,f,topic,df,st,src,notes})),null,1)):""}</textarea><div class="act" style="margin-top:10px">${ex?"":`<button class="btn pri" data-a="doimport">Add to bank</button>`}<button class="btn" data-a="close">Close</button></div><p class="note" id="ioerr" style="margin-top:8px"></p></div>`;const fl=$("#fl");if(fl)fl.onchange=e=>{const r=new FileReader();r.onload=()=>{$("#io").value=r.result};r.readAsText(e.target.files[0])};return}
+const q=S.edit;if(!q){el.innerHTML="";return}
+const fs=F[q.fmt].f.map(([k,l,t,o,h])=>`<div class="row"><label for="f_${k}">${l}${o?" (optional)":""}${h?` <small>${h}</small>`:""}</label>${t==="text"?`<input id="f_${k}" value="${E(q.f[k])}">`:`<textarea id="f_${k}" rows="${t==="lines"?5:3}">${E(q.f[k])}</textarea>`}</div>`).join("");
+el.innerHTML=`<div class="ed"><h2>${q.isNew?"New":"Edit"} question</h2><div class="row"><label for="fmt">Format</label><select id="fmt" ${q.isNew?"":"disabled"}>${Object.keys(F).map(k=>`<option value="${k}" ${k===q.fmt?"selected":""}>${F[k].n}</option>`).join("")}</select></div>${fs}<div class="two"><div class="row"><label for="topic">Topic</label><input id="topic" value="${E(q.topic)}"></div><div class="row"><label for="df2">Difficulty</label><select id="df2">${["Easy","Medium","Hard"].map(d=>`<option ${d===q.df?"selected":""}>${d}</option>`).join("")}</select></div><div class="row"><label for="src">Source</label><input id="src" value="${E(q.src)}"></div></div><div class="row"><label for="notes">Notes for the reviewer</label><input id="notes" value="${E(q.notes)}"></div><p class="err" id="eerr"></p><div class="act"><button class="btn pri" data-a="save">Save question</button><button class="btn" data-a="close">Cancel</button></div></div>`;
+$("#fmt").onchange=e=>{collect();q.fmt=e.target.value;q.f={};editor()};
+if(q.isNew&&!q._o){q._o=1;el.scrollIntoView({block:"nearest"})}}
+function collect(){const q=S.edit;if(!q)return;for(const [k] of F[q.fmt].f){const e=$("#f_"+k);if(e)q.f[k]=e.value}q.topic=$("#topic").value;q.df=$("#df2").value;q.src=$("#src").value;q.notes=$("#notes").value}
+function examples(fmt,topic){const a=S.items.filter(q=>q.fmt===fmt&&q.st==="Approved");const t=a.filter(q=>topic&&q.topic&&q.topic.toLowerCase()===topic.toLowerCase());return [...t,...a].filter((x,i,r)=>r.indexOf(x)===i).slice(0,6).map(q=>({f:q.f}))}
+function genPanel(){const g=S.gen,fo=Object.keys(F).map(k=>`<option value="${k}" ${k===g.fmt?"selected":""}>${F[k].n}</option>`).join("");
+const common=`<div class="two"><div class="row"><label>Topic</label><input data-g="topic" value="${E(g.topic)}" placeholder="e.g. Indian cinema"></div><div class="row"><label>How many (1 to 6)</label><input data-g="count" type="number" min="1" max="6" value="${E(g.count)}"></div><div class="row"><label>Difficulty</label><select data-g="df">${["Easy","Medium","Hard"].map(d=>`<option ${d===g.df?"selected":""}>${d}</option>`).join("")}</select></div></div><div class="two" style="grid-template-columns:1fr 2fr"><div class="row"><label>Audience</label><input data-g="audience" value="${E(g.audience)}" placeholder="Class 8-10, corporate"></div><div class="row"><label>Extra instructions (optional)</label><input data-g="extra" value="${E(g.extra)}"></div></div>`;
+let top=`<div class="ed"><h2>Generate drafts</h2><div class="act" style="margin-bottom:12px"><button class="btn sm ${g.mode==="brief"?"on":""}" data-a="mode" data-id="brief">From a brief</button><button class="btn sm ${g.mode==="link"?"on":""}" data-a="mode" data-id="link">From a link</button></div>`;
+if(g.mode==="brief")top+=`<div class="row"><label>Format</label><select data-g="fmt">${fo}</select></div>${common}<button class="btn pri" data-a="gen" ${g.busy?"disabled":""}>${g.busy==="gen"?"Writing…":"Generate"}</button>`;
+else{top+=`<div class="row"><label>Page link</label><input data-g="url" value="${E(g.url)}" placeholder="https://"></div><button class="btn" data-a="angles" ${g.busy?"disabled":""}>${g.busy==="angles"?"Reading the page…":"Suggest angles"}</button>`;
+if(g.angles)top+=`<p class="note" style="margin-top:12px">${E(g.angles.title||"")}. ${(g.angles.facts||[]).slice(0,8).map(E).join(" · ")}</p>`+(g.angles.angles||[]).map((a,i)=>`<label class="angle"><input type="radio" name="ang" data-g="angle" value="${i}" ${String(g.angle)===String(i)?"checked":""}><b>${E(F[a.fmt]?F[a.fmt].n:a.fmt)}</b>: ${E(a.idea)}<br><span class="note">${E(a.why)}</span></label>`).join("")+common+`<button class="btn pri" data-a="genlink" ${g.busy||g.angle===""?"disabled":""}>${g.busy==="gen"?"Writing…":"Write from this angle"}</button>`}
+top+=(g.err?`<p class="err">${E(g.err)}</p>`:"")+`</div>`;
+top+=g.out.map((q,i)=>`<article class="card"><div class="meta"><span class="tag fmt">${E(F[q.fmt].n)}</span><span class="tag">Not saved</span>${check(q).length?`<span class="tag warn">${E(check(q)[0])}</span>`:""}</div>${body(q)}${q.notes?`<p class="note">${E(q.notes)}</p>`:""}<div class="act"><button class="btn sm pri" data-a="savegen" data-id="${i}">Save as draft</button><button class="btn sm" data-a="dropgen" data-id="${i}">Discard</button></div></article>`).join("");
+$("#gen").innerHTML=top}
+document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.g;if(k){S.gen[k]=e.target.value;if(k==="fmt"||k==="angle")genPanel()}});
+["qs","st","df"].forEach(i=>$("#"+i).addEventListener("input",render));
+async function loadAll(){let all=[],from=0;for(;;){const {data,error}=await sb.from("questions").select("*").order("created_at",{ascending:false}).range(from,from+999);if(error)throw error;all=all.concat(data);if(data.length<1000)break;from+=1000}S.items=all}
+const row=q=>({fmt:q.fmt,f:q.f,topic:q.topic||"",df:q.df||"Medium",st:q.st||"Draft",src:q.src||"",notes:q.notes||""});
+async function act(a,id,b){const q=S.items.find(x=>x.id===id),g=S.gen;
+try{
+if(a==="fmt")S.fmt=id;
+else if(a==="tab")S.tab=id;
+else if(a==="new"){S.io=null;S.tab="bank";S.edit={fmt:S.fmt==="all"?"mcq":S.fmt,f:{},topic:"",df:"Medium",st:"Draft",src:"",notes:"",isNew:1}}
+else if(a==="edit"){S.io=null;S.tab="bank";S.edit=JSON.parse(JSON.stringify(q))}
+else if(a==="close"){S.edit=null;S.io=null}
+else if(a==="save"){collect();const d=S.edit;const r=row(d);if(d.isNew){r.st="Draft";const {data,error}=await sb.from("questions").insert(r).select().single();if(error)throw error;S.items.unshift(data)}else{const {data,error}=await sb.from("questions").update(r).eq("id",d.id).select().single();if(error)throw error;S.items[S.items.findIndex(x=>x.id===d.id)]=data}S.edit=null}
+else if(a==="adv"){const st=ST[(ST.indexOf(q.st)+1)%3];const {error}=await sb.from("questions").update({st}).eq("id",id);if(error)throw error;q.st=st}
+else if(a==="del"){if(S.del===id){const {error}=await sb.from("questions").delete().eq("id",id);if(error)throw error;S.items=S.items.filter(x=>x.id!==id);S.del=null}else{S.del=id;render();return}}
+else if(a==="verify"){q._busy=1;render();try{const v=await api("/api/verify",{fmt:q.fmt,f:q.f});const {error}=await sb.from("questions").update({verdict:v}).eq("id",id);if(error)throw error;q.verdict=v}finally{delete q._busy}}
+else if(a==="export"){S.edit=null;S.io="export"}
+else if(a==="import"){S.edit=null;S.io="import"}
+else if(a==="doimport"){let r;try{r=JSON.parse($("#io").value);if(!Array.isArray(r)||r.some(x=>!F[x.fmt]||!x.f))throw 0}catch(_){$("#ioerr").textContent="That isn’t a valid list of questions. Choose the full JSON file.";return}
+$("#ioerr").textContent="Importing…";for(let i=0;i<r.length;i+=100){const {error}=await sb.from("questions").insert(r.slice(i,i+100).map(row));if(error)throw error}await loadAll();S.io=null}
+else if(a==="out"){await sb.auth.signOut();return}
+else if(a==="mode"){g.mode=id;g.err=""}
+else if(a==="gen"||a==="genlink"){g.err="";g.busy="gen";genPanel();const n=Math.min(6,Math.max(1,+g.count||3));let body={count:n,topic:g.topic,df:g.df,audience:g.audience,extra:g.extra};
+if(a==="gen"){body.fmt=g.fmt}else{const an=g.angles.angles[+g.angle];body={...body,fmt:an.fmt,url:g.angles.url,angleIdea:an.idea,pageText:g.angles.pageText}}
+body.examples=examples(body.fmt,g.topic);try{const r=await api("/api/generate",body);g.out=r.questions.map(x=>({...x,topic:g.topic,df:g.df}))}finally{g.busy=""}}
+else if(a==="angles"){g.err="";g.busy="angles";g.angle="";genPanel();try{g.angles=await api("/api/angles",{url:g.url})}finally{g.busy=""}}
+else if(a==="savegen"){const x=g.out[+id];const {data,error}=await sb.from("questions").insert({...row({...x,st:"Draft"})}).select().single();if(error)throw error;S.items.unshift(data);g.out.splice(+id,1)}
+else if(a==="dropgen")g.out.splice(+id,1);
+}catch(e){const m=e.message||String(e);if(S.tab==="gen"){g.err=m}else if($("#eerr")){$("#eerr").textContent=m;return}else if($("#ioerr")){$("#ioerr").textContent=m;return}else alert(m);}
+if(a!=="del")S.del=null;render()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b)act(b.dataset.a,b.dataset.id)});
+async function boot(s){
+if(!s){S.user=null;$("#app").hidden=true;$("#auth").hidden=false;return}
+S.user=s.user;
+const {data}=await sb.from("profiles").select("role").eq("id",s.user.id).single();
+S.role=(data&&data.role)||"contributor";S.rev=S.role==="admin"||S.role==="reviewer";
+try{await loadAll()}catch(e){console.error(e)}
+$("#auth").hidden=true;$("#app").hidden=false;render()}
+sb.auth.onAuthStateChange((ev,s)=>{if(ev==="TOKEN_REFRESHED"||(ev==="SIGNED_IN"&&S.user&&s&&S.user.id===s.user.id))return;setTimeout(()=>boot(s),0)});
+$("#go").onclick=async()=>{const em=$("#em").value.trim();if(!em)return;$("#amsg").textContent="Sending…";const {error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:false,emailRedirectTo:location.origin}});$("#amsg").textContent=error?"Could not send the link. Check that this email has been invited.":"Check your inbox for the sign-in link."};
+</script>
+</body>
+</html>

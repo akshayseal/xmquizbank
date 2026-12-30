@@ -1,0 +1,1344 @@
+[
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "Benjamin Franklin flew a kite with a metal key attached to its string during a thunderstorm. What did his experiment help demonstrate?",
+   "opts": "Clouds contain water vapour only.\nLightning is a form of electricity.\nWind produces magnetic energy.\nRainwater conducts heat.",
+   "ans": "Lightning is a form of electricity."
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "In sports, the “unhappy triad” or “terrible triad” is also known as a blown ____. It consists of injuries to the anterior cruciate ligament, medial collateral ligament, and meniscus. Fill in the blank with a part of the human body that is rather vulnerable to injury and wear and tear.",
+   "opts": "Ankle\nHip\nKnee\nShoulder",
+   "ans": "Knee"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "Fat Bear Week is celebrated in September-October at Katmai National Park, Alaska, where the brown bears feast on salmon. Nature-lovers then vote for the chubbiest bear. While this might sound silly, getting chubby is essential for these bears. Why?",
+   "opts": "Aestivation\nShowing Strength\nAttractiveness to mate\nHibernation",
+   "ans": "Hibernation"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Just weeks after the voting, all the bears of Katmai will head to their dens to snooze for the winter. Over the next few months, each bear could lose up to one-third of its body weight. In April, they will return and get back to normal life!"
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "Which technology uses a decentralised, distributed digital ledger to record transactions across many computers?",
+   "opts": "Big Data Analytics\nCloud Computing\nBlockchain\nInternet of Things",
+   "ans": "Blockchain"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "What is the name of the region of the solar system beyond Neptune that is a vast ring of icy bodies, including Pluto?",
+   "opts": "The Kuiper Belt\nThe Oort Cloud\nThe Asteroid Belt\nThe Comet Belt",
+   "ans": "The Kuiper Belt"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "This international treaty, signed in 1987, was designed to protect the Earth's ozone layer by phasing out the production of numerous substances that are responsible for ozone depletion, such as chlorofluorocarbons. It is often cited as a successful example of global environmental cooperation. In which Canadian city was this landmark protocol signed?",
+   "opts": "Winnipeg\nOttawa\nVancouver\nMontreal",
+   "ans": "Montreal"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "What is the study of insects called?",
+   "opts": "Ornithology\nIchthyology\nHerpetology\nEntomology",
+   "ans": "Entomology"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "The material shown here is the most commonly-produced plastic. Which hydrocarbon’s polymers are used to create this? The hydrocarbon itself is a sweet-smelling gas, that is also used to ripen fruits.",
+   "opts": "Ethylene\nPropylene\nAcetylene\nEthanol",
+   "ans": "Ethylene"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "Which of the following is an example of a seed that is dispersed by wind?",
+   "opts": "Coconut\nMango\nDandelion\nSunflower",
+   "ans": "Dandelion"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "mcq",
+  "f": {
+   "q": "This small but critical region of the vertebrate brain, located just beneath the cerebrum and near the brainstem, serves as the central control for many vital bodily functions, including regulating body temperature, hunger, thirst, and fatigue. It constantly monitors blood temperature and initiates processes like shivering or sweating to maintain homeostasis. What key region of the brain is responsible for these essential regulatory functions?",
+   "opts": "Pituitary gland\nAmygdala\nHypothalamus\nHippocampus",
+   "ans": "Hypothalamus"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "This clip is based on the biography of a famous scientist. Name him.",
+   "ans": "Stephen Hawking",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Audio/video clue on slide. (The Theory of Everything)"
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "What material, used in electronic devices like smartphones, smartwatches, and TV screens is being tested here?",
+   "ans": "Gorilla® Glass",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Audio/video clue on slide."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "Why does tea cool faster in a saucer than in a cup?",
+   "ans": "Larger surface area → faster heat loss.",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Reasoning: Heat escapes more efficiently through evaporation and convection when surface area is increased."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "Fill in the blank with the name of a genus from the family Rutaceae, often included in spice mixes and bath salts: _____ maxima, _____ reticulata, _____ japonica",
+   "ans": "Citrus",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": ""
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "Smart Nora is a device that has 2 components – one is inserted into your pillow (and connected to a pump under your bed).  The other is an AI-powered ‘pebble’ that detects something and sends a signal to the first component to raise your pillow if needed, to fix the problem. What is Smart Nora used to detect/ monitor?",
+   "ans": "Snoring",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Snoring is more than just an annoyance! Disrupted sleep can cause many health problems. The human body needs continuous deep sleep to repair cells and strengthen the immune system. Continuous sleep also helps regulate the stress hormone and enhances memory and focus."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "This oviparous, semi-aquatic mammal with a beaver-like tail was once believed to be a fake! When scientists first examined its preserved body, they thought sailors had stitched parts of different animals together as a joke. Which animal is this, whose unique features make it important in the study of evolution?",
+   "ans": "Platypus",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Tie-break question."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "The first patent was granted to H.N. Wadsworth in 1857. The design used a bone handle with Siberian boar hair, which were problematic because they retained bacteria, dried poorly, and often fell out. What product was this, something used everyday now?",
+   "ans": "Toothbrush",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Tie-break question."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "The browning of sugar under heat during cooking produces a rich brown colour and a buttery flavour. What is this process called?",
+   "ans": "Caramelisation",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Audio/video clue on slide. Tie-break question."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "In a car’s engine, coolant is used to keep it cool. In colder regions, an additive is commonly added to the coolant to lower its freezing point and prevent engine damage. What is this additive called? Most commonly it contains the chemical ethylene glycol.",
+   "ans": "Antifreeze",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Audio/video clue on slide. Tie-break question. Antifreeze works by lowering the freezing point of the coolant in the cooling system.  This helps the mixture stay liquid even when the outside temperature drops below zero degrees Celsius."
+ },
+ {
+  "fmt": "short",
+  "f": {
+   "q": "Name this brilliant scientist who formulated an equation which is today one of the basic tools for interpreting the spectra of stars. He also invented an instrument to measure the weight and pressure of solar rays.",
+   "ans": "Dr. Meghnad Saha",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati prelims",
+  "notes": "Tie-break question."
+ },
+ {
+  "fmt": "match",
+  "f": {
+   "q": "Match each clue on the answer sheet to an option in Column B",
+   "pairs": "Nihonium = Japan\nWolf Spider = Lycosa tarantula\nWindshield Wipers = Mary Anderson\nCandela = Luminous Intensity\nHasselblad = Moon\nVeins = Circulatory",
+   "decoys": "Norway\nHeteropoda maxima\nNils Bohlin"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "6 clues, 9 options on screen (3 decoys). Clue order read from the answer slides."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "In which state/UT would you find an all women bottling plant for LPG cylinders run by IndianOil?",
+   "ans": "Ladakh",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Audio/visual clue on slide. "
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "The bark of the tree contains product ‘x’, which was used to treat a deadly disease ‘y’. But in the 20th century, the production of synthetic ‘x’ and similar drugs led to a drop in cultivation of these trees. What are ‘x’ and ‘y’?",
+   "ans": "X= Quinine and Y= Malaria",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "What is this black material (along with cobblestone) that is being used to create a nether portal in this Minecraft video? In real life, it is an igneous rock that is used to make extremely sharp knives!",
+   "ans": "Obsidian",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Audio/visual clue on slide. "
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "In 1974, X was introduced in the market as Büvös Kocka in Hungarian. Initially a tool designed to demonstrate a concept in spatial reasoning, X’s breakthrough came when it was commercialised and adopted by enthusiasts, sparking a global phenomenon. X is the world’s bestselling toy, with more than 500 million pieces sold. It has more than 43 quintillion different combinations. What is X?",
+   "ans": "Rubik’s Cube",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "X, a ground-breaking material accidentally discovered in the 1960s, emerged as a result of research aimed at finding lightweight yet durable alternatives to steel for automotive tires. The key breakthrough came when head researcher Stephanie Kwolek observed an unexpected polymer formation during an experiment, yielding fibres with extraordinary tensile strength and heat resistance. Initially dismissed as unpromising, further examination revealed X's potential to revolutionise multiple industries. X’s unique properties made it indispensable in applications ranging from ___________ vests to aerospace engineering. Its versatility and life-saving potential cemented its legacy as a material of the future, born out of chance and curiosity. Identify X",
+   "ans": "Kevlar",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "In September 2025, a company, created by these siblings, announced that it would stop selling its products to groups majority-owned by Chinese, Russian, Iranian, or North Korean entities due to national security concerns. The company’s stated goal is to research AI systems' safety and reliability. Perhaps its best-known product is named for this 20th century polymath, Dr C. E. Shannon. Name the company and this product.",
+   "ans": "Anthropic, Claude",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "(after Claude Elwood Shannon, American mathematician and electrical engineer)"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "José Bonifacio de Andrada e Silva discovered a crystal of this substance in a mine on the island of Utö, Sweden in 1800. Johan August Arfwedson determined that it was an element in 1817. Jöns Jacob Berzelius named it after the Greek for “stone”. In the 21st century, three scientists won the Nobel Prize in Chemistry for using it to change the world. What specific object did these 3 scientists end up creating?",
+   "ans": "Lithium",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "John B Goodenough, M. Stanley Whittingham, Akira Yoshina won the 2019 Nobel Prize in Chemistry “for the development of lithium-ion batteries”"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "When exposed to sun light, our skin cells produce more melanin to protect against UV damage. This leads to X, which is the body’s defense mechanism against possible DNA damage from UV rays. But excessive exposure to UV rays overwhelms this defense, leading to Y. What are X and Y?",
+   "ans": "X – Tan, Y – Sunburn",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Melanin acts as a natural sunscreen. People with more melanin (darker skin) have greater protection against sunburn and skin damage. Also used in Kolkata city final."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This memorial was inaugurated on the centenary of Asia’s oldest refinery. Where in India would you find this refinery operated by IndianOil?",
+   "ans": "Digboi",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Audio/visual clue on slide. "
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This device sends out a ______ wave, which hits the target and returns. The return wave has a different wavelength. A formula is applied, and thanks to the difference in wavelength, the _____________ is calculated. This could lead to a heavy fine! What is the device and what waves are used?",
+   "ans": "Speed cameras or traffic enforcement cameras;",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Radio waves"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This man revolutionised the High Jump. His unconventional style of jumping is scientifically better than the old scissor-leg style. Name him/ or the style of jumping.",
+   "ans": "Dick Fosbury and the Fosbury Flop",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Audio/visual clue on slide. The genius of the Fosbury Flop is that it allows the athlete to bend his or her back around the bar at the peak, causing the athletes body to clear the bar while his or her centre of mass travels under the bar."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This activity has depleted a vital resource to critical levels in Punjab, Haryana, Delhi, and western Uttar Pradesh. Perhaps more significantly it is leading to global sea levels rising. This is because earth's weight distribution is changing, making the planet's spin axis drift and wobble differently. What activity is this?",
+   "ans": "Groundwater extraction",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Groundwater pumped from underground reservoirs or aquifers caused a global sea level rise of 6.24 mm between 1993 and 2010."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "A fatal 1937 accident at a Texas school could have been avoided had people evacuated in time. This led to Mercaptan, a harmless but foul agent being added to a potential ‘danger’. Mercaptan (or similar substances) enable us to detect and prevent disaster. What is Mercaptan added to?",
+   "ans": "Cooking Gas (LPG)",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Typically, these comprise inert tablets (like sugar pills) or inert injections (like saline). There is no evidence that these have any healing effect but are known to reduce the feeling of pain in several medical situations. What exactly are we talking about?",
+   "ans": "Placebos",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "In 2009, which country held a cabinet meeting of its ministers underwater in an attempt to highlight the danger it faced due to global warming? Indeed some scientists have warned it will be submerged within the next few decades if the rate of global warming continues at the present rate.",
+   "ans": "Maldives",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Based on the Siphon effect, a phenomenon that allows liquid to flow from a higher elevation to a lower elevation without the use of a pump, the first patent for this was issued to Alexander Cummings in 1775. Said to have been invented for Queen Elizabeth I by her godson Sir John Harrington, this is the basic mechanism of what common equipment?",
+   "ans": "Flush Toilet",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Guwahati city final",
+  "notes": "Also used in Kolkata city final."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This BBC documentary tells the sad tale of a lake that has suffered an environmental catastrophe in the last few decades, after the principal rivers draining into it were diverted for growing cotton. Now part of UNESCO's Memory of the World Register and serving as a poignant reminder of the devastating consequences of environmental degradation, which water body is this?",
+   "ans": "Aral Sea (1960s and today)",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": "Audio/visual clue on slide. "
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Her first baby was Bonnie. Next, she had twins called Sally and Rosie. Finally, she produced triplets Lucy, Darcy and Cotton. In late 2001, she developed arthritis and had to be treated with anti-inflammatory drugs. But she didn’t get better, and in 2003, she was unfortunately diagnosed with progressive lung disease. She eventually died on 14 February 2003. Which Scottish lass am I talking about and what was special about it?",
+   "ans": "Dolly the Sheep, the first mammal to be cloned",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "The world’s first commercial ________ powered passenger train, the ‘Coradia iLint’, was developed and built by the French rolling stock manufacturer Alstom. Fill in the blanks with an element that was recently in news in India for similar reasons.",
+   "ans": "Hydrogen",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "What did these people cofound, initially as a non-profit; which then morphed into at least one for profit company?",
+   "ans": "Sam Altman, Elon Musk; OpenAI Founders",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This sport, once part of the Olympics, allows 8 persons in a team, but unusually mandates a maximum total weight for the team. It is highly technical, with Newton’s Laws coming to play in a very basic manner. What sport is this which was once popular among sailors on sailing ships whose job involved this activity?",
+   "ans": "Tug-of-War",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Complete the list- ____, Eris, Haumea, Makemake, Gonggong, Quaoar, Sedna, Ceres and Orcus. What is this list?",
+   "ans": "Pluto & the Minor Planets of the Solar System",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Explain this dangerous phenomenon. Why is it happening?",
+   "ans": "Arcing, because metal is being used inside a microwave oven.",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": "Audio/visual clue on slide. Metals reflect the microwaves instead of absorbing them."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This computer, whose development began at Carnegie Mellon University in 1985 under the name ChipTest, was eventually manufactured by IBM. It created history in the development of AI. What is its name, and what great achievement did it accomplish in 1996-97?",
+   "ans": "Deep Blue",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": "It became the first computer to beat a reigning world champion in a Chess Match."
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "In the mid 1980s, and again in the 1990s, in a certain Olympic sport changes (suggested by scientists) were made in the specifications of the equipment being used’. Interestingly these were introduced to REDUCE the records being created? Which sport are we talking about, and why was this done?",
+   "ans": "Javelin Throw",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This manhole-cleaning robot has a spider-like appearance. Developed by Genrobotics, it eliminates the need to manually clean dirty gutters, a job that is both illegal and dangerous for the people involved. What name of Telugu origin does it have?",
+   "ans": "Bandicoot",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": "Audio/visual clue on slide. "
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "What is the phenomenon when an object at great speed is silent until it passes followed by a deafening sound, called? Also, what are objects that travel faster than the speed of sound called?",
+   "ans": "Sonic Boom, Supersonic",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": "Audio/visual clue on slide. "
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "With respect to electricity, what does this map represent?",
+   "ans": "Types of electric socket installations",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Kolkata city final",
+  "notes": ""
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "Though developed by Leonhard Euler in 1727; this ratio is named for an English scientist. It qualifies the relationship between tensile or compressive stress",
+   "c2": "(force per unit area) and axial strain (proportional deformation) in the linear elastic region of a material. Represented by the capital letter ‘E’, rubber has a low value, whilst steel has a high value.",
+   "c3": "For 4 points which two word term predicts how much a material sample extends under tension or shortens under compression?",
+   "ans": "Young’s Modulus",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "This process, whose name is derived from the Greek, is most often observed in insects. It can be complete, incomplete or not at all.",
+   "c2": "The giant sunfish, Mola alexandrine, is the largest known animal to undergo this process, growing from a tiny larva to heavy specimens that could weigh over 2,700 kg.",
+   "c3": "For 4 points, name this biological process in which a living creature undergoes a conspicuous and relatively abrupt change in its body structure as part of its development- as can be seen in the life cycle of a butterfly.",
+   "ans": "Metamorphosis",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "This product was first used in ancient Sumer, the people of the Indus Valley Civilisation and ancient Egypt. Made of crushed gemstones, lac, ochre and emollients such as oil or wax, this product was often a symbol of status rather than",
+   "c2": "gender, while in ancient China, this product was used as a protective layer of delicate skin. This product started becoming popular in 16th century Europe, and candlemakers influenced the modern shape of this product.",
+   "c3": "For 4 points, what cosmetic product, a classic identifier of forensic analysis, is applied iconically in a shape called Cupid’s bow?",
+   "ans": "Lipstick",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "This word is used to define the field of mechanics concerned with the launching, flight behaviour and impact effects of projectiles. This word is also the science or art of designing and accelerating projectiles so as to achieve a desired performance.",
+   "c2": "This word is used to describe a free-moving body with momentum, which can be subject to forces such as those exerted by pressurized gases from a gun barrel or a propelling nozzle, normal force by rifling, and gravity and air drag during flight.",
+   "c3": "For the point, identify this word originating from the Greek verb meaning “to throw”, which in criminal cases involves analysis of bullets and bullet impacts to determine information of use to a court or other part of a legal system.",
+   "ans": "Ballistics",
+   "alt": "ballistic"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "In 1960, the bathyscaphe Trieste, piloted by Don Walsh and Jacques Piccard, visited this feature for the first time, where it briefly disturbed benthic sediment (+) before returning to the surface. Located near the island of Guam, this feature is the site of recent robotic descents by vessels such as the DSV Limiting Factor () For the points, name this subduction-formed trench in the western Pacific Ocean, the deepest known point on Earth’s seafloor.",
+   "c2": "",
+   "c3": "",
+   "ans": "Mariana Trench",
+   "alt": "accept Challenger Deep"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": "Clue breaks not found; split into three clues."
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "This genus has 23 species, all found in Asia, Africa and Gibraltar in Europe. Mostly frugivorous, some species, such as the southern pig-tailed ones, also eat insects and small mammals. Animals of this genus live in social groups headed by a matriarch. (+) Indian species of this genus include Arunachal, Assam, bonnet and lion-tailed. In recent times, this animal made for heartbreaking news as a baby of the () Japanese “fuscata” species named Punch-kun, clutching a soft toy, passed away of an intestinal infection. For 4 points, name this Old World monkey genus.",
+   "c2": "",
+   "c3": "",
+   "ans": "Macaque",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": "Clue breaks not found; split into three clues."
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "Canadian engineer and inventor Steve Mann developed an early version of this invention in 1978. From 1997 onwards, Oakley has filed 600+ patents related to the technology for this invention. (+) In 2012, Canon announced the MR (Mixed Reality) System which simultaneously merges virtual objects with the real world at full scale and in 3D. In 2014, some NBA team fans enhanced their viewing experience with a version of this invention on the CrowdOptic Platform using () Google glass. For the points, what controversial invention, commonly available since 2025, is an example of wearable tech?",
+   "c2": "",
+   "c3": "",
+   "ans": "Smartglasses",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": "Clue breaks not found; split into three clues."
+ },
+ {
+  "fmt": "powered",
+  "f": {
+   "c1": "Outputs of this phenomenon that hurt most occur in fields such as healthcare, on account of wrong dosages or missed interactions, legal and academic work, due to nonexistent cases or references, and finance (+) where figures or compliance citations may be invented. This phenomenon is caused by incomplete, outdated, biased, or contradictory datasets, or because models and benchmarks reward a complete answer over admission of uncertainty. () What phenomenon, also occasioned by vague instructions or setups without live tools/retrieval, is sometimes a feature of AI outputs?",
+   "c2": "",
+   "c3": "",
+   "ans": "Hallucinations",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi powered buzzer",
+  "notes": "Clue breaks not found; split into three clues."
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "In 2004, a research team led by Kōsuke Morita [[KOHS-keh moh-REE-tah]] discovered a substance recognized by this system, naming it after Japan. Periods in this system represent the number of electron shells, while its groups represent the number of valence electrons. The third column on this system is named after one of its members, scandium. For the point, name this system which organizes the chemical elements by atomic number.",
+   "ans": "periodic table of elements",
+   "alt": "prompt on descriptions along the lines of \"organizing elements\""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "This ocean contains a network of seamounts and volcanoes dubbed the \"hotspot highway.\" Changes in the atmosphere over this ocean can lead to differences in temperature and in the quantity of rain in a phenomenon called La Niña. This ocean is home to the deepest known point of the seafloor, Challenger Deep. For the point, name this body of water with a namesake “Ring of Fire,” the largest ocean on Earth.",
+   "ans": "Pacific Ocean",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Resprouters are plants that can survive this phenomenon because they can use dormant buds. To survive this phenomenon, some plants have self-pruning branches to avoid it traveling from the surface to the canopy, while other trees have thick bark in order to protect from high temperatures. For the point, name this phenomenon which can devastate ecosystems by causing conflagrations in which flames burn plants.",
+   "ans": "fire",
+   "alt": "accept forest fire; accept wildfire; accept bushfire"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Patients with Down syndrome are susceptible to a version of this disease caused by an extra copy of the APP gene on chromosome 21. Subsequent studies have disproved a theory that this disease is caused by aluminum saucepans, and the most common treatment for this disease employs galantamine and donepezil. Beta-amyloid plaques are a potential cause of, for the point, what neurodegenerative disease responsible for senile dementia?",
+   "ans": "Alzheimer’s disease",
+   "alt": ""
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "For a photon, this quantity is equal to the frequency multiplied by the Planck constant. In a rest frame, Albert Einstein related this quantity to the product of mass and the speed of light squared. This quantity is often measured in joules, and it is defined as the capacity of a physical system to do work. An object possesses the kinetic form of this quantity if it is in motion. For the point, name this concept, which power plants convert into electricity from sources like the sun or fossil fuels.",
+   "ans": "energy",
+   "alt": "accept photon energy; accept kinetic energy"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "The \"hyper-\" type of these events is defined by twin hyperenergetic jets. The type-1a type of these events occurs when a white dwarf accumulates mass from another star and surpasses the Chandrasekhar limit. The core-collapse variety of these events occurs when a star runs out of fuel to fuse, leaving behind a neutron star or a black hole. For the point, name these violent explosions that end the life of a massive star.",
+   "ans": "supernovas",
+   "alt": "accept hypernova; do NOT accept or prompt on “nova”"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "\"Pepper\" is an example of these machines developed by Aldebaran. One of these machines known as \"Atlas\" was initially designed for search and rescue tasks. Companies such as Engineered Arts and Boston Dynamics specialize in creating these machines, one example of which called \"Optimus\" is produced by Tesla. For the point, name these machines which can automatically carry out complex tasks, often appearing as humanoids.",
+   "ans": "robots",
+   "alt": "accept humanoid robot; accept droid; prompt on “android” or “clanker”"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "The oldest living example of this flower is over 1,000 years old and is located on the wall of Germany’s Cathedral of Hildesheim. This flower can have its outgrowths reduced by blocking its LOG gene, or the lonely guy gene. This state flower of New York can present with a small fruit known as its namesake hip. For the point, name this commonly red flower with prickles that is often associated with love.",
+   "ans": "roses",
+   "alt": "accept rose hips"
+  },
+  "topic": "Science",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "IndianOil Science Quiz 4.0, Delhi normal buzzer",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "The current postmaster of this post office is Rinchen Chhering, who has been in this post since its opening in 1983. Situated at an altitude of 4,440 meters, Chhering serves India’s highest permanently functioning post office, which is situated in which village of Himachal Pradesh, located in the Lahaul and Spiti district?",
+   "ans": "Hikkim",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Exempted from GST, this citizen-centric service began in 2016. It starts at Rs. 30 for a 250 ml bottle over the counter, or Rs. 121 with Speed Post. Available via the e-Post Office portal, this unique offering is directly sourced from Uttarakhand. Which item of religious significance is this?",
+   "ans": "Gangajal",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Reflecting its transition from a conventional communication network to an institution of last mile public service delivery, India post encapsulates its philosophy in a motto which was adopted into its logo in 2024. It reflects a proactive approach in enhancing service delivery and public engagement. What is this motto?",
+   "ans": "Dak Sewa Jan Sewa",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "India post issued a Commemorative Stamp as part of the 1978 Pride of India series that pays a tribute to an iconic conversation between 2 figure, via the Shloka: “Karmanye Vadhika Raste Ma Phaleshu Kadachana”. What more than 2100 year old work was honoured by this stamp?",
+   "ans": "Bhagavad Gita",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Situated on Sansad Marg, near Connaught place, it was designed by Anand Burdhan of Dr. BR Ambedkar University, Delhi. After starting in 1968, it was later redeveloped in 2011, with visitors now being able to print personalised “my stamp” sheet packs. Which place is being talked about?",
+   "ans": "National Philatelic Museum",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Featuring personalities like Morris Travers, Krishnaraja Wadiyar IV, Swami Vivekananda, and Satish Dhawan, India post launched a commemorative se-tenant stamp in 2008 for the centenary of which iconic institution whose alumni include Ritu Karidhal and Sudha Murthy?",
+   "ans": "IISC, Bangalore",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "Designed by the Scottish architect John Begg and completed in 1913, which Indian city’s general post office’s Indo-Saracenic design is inspired by Bijapur’s Gol Gumbaz? The building also houses a war memorial commemorating the employees who died in the First World War.",
+   "ans": "Mumbai",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "normal",
+  "f": {
+   "q": "A Fellow of the Royal Geographical Society, Jal Manekji Cooper authored several books, including India Used Abroad, India Used in Burma and Early Indian Cancellations. In 1997, India Post issued a commemorative stamp in recognition of his contributions to a field whose name, coined by Frenchman Georges Herpin, loosely translates to “love of that which is exempt from tax”. Which field was Cooper a pioneer of in India?",
+   "ans": "Philately",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Buzzer Philately quiz",
+  "notes": ""
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This stamp commemorates the inauguration of the Prime Minister’s new office as of February 2026. The office and the nearby metro station were both renamed. What is the new name of the PMO and the Udyog Bhavan metro station?",
+   "ans": "Seva Teerth",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Stamp image on slide. Hindi: Q1. यह डाक टिकट फरवरी 2026 में प्रधानमंत्री जी के नए कार्यालय के उद्घाटन की याद दिलाता है। इस कार्यालय और पास के मेट्रो स्टेशन, दोनों का नाम बदल दिया गया था। PMO और उद्योग भवन मेट्रो स्टेशन का नया नाम क्या है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "India Post issued a first of its kind stamp in India on December 13, 2006. The stamp depicts an Indian white Sandalwood and is issued in the denomination of  ₹15 with a print run of 3 million stamps. What was so special about this stamp?",
+   "ans": "India’s first scented stamp",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Stamp image on slide. Hindi: Q2. 13 दिसंबर 2006 को भारतीय डाक ने भारत में अपनी तरह का पहला डाक टिकट जारी किया था। ₹15 मूल्यवर्ग के इस टिकट पर भारतीय सफेद चंदन को दर्शाया गया था और इसकी 30 लाख प्रतियाँ छापी गई थीं। इस डाक टिकट की क्या विशेषता थी?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "India Post also acts as a primary frontline administrator and delivery channel for the _______ _________ yojana, which is a small savings scheme for a girl child by the Government of India under Beti Bachao, Beti Padhao. The account under this scheme earns 8.2% interest per annum, and the account matures after 21 years. Which scheme?",
+   "ans": "Sukanya Samriddhi Yojana",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Hindi: Q3. भारतीय डाक ‘________ ________ योजना’ के संचालन और क्रियान्वयन में भी प्रमुख भूमिका निभाता है। यह भारत सरकार द्वारा ‘बेटी बचाओ, बेटी पढ़ाओ’ अभियान के अंतर्गत बालिकाओं के लिए शुरू की गई एक लघु बचत योजना है। इस योजना के तहत खोले गए खाते पर 8.2% वार्षिक ब्याज मिलता है और इसकी परिपक्वता अवधि 21 वर्ष है। यह कौन-सी योजना है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This journey took place in a Humber-Sommer on February 18, 1911, when Henri Pequet took 6,500 letters with him from Prayagraj to Naini in under 13 minutes. In 2011, the 100th anniversary of this event was commemorated by the India post with original post cards and a souvenir sheet. This journey holds which unique worldwide distinction?",
+   "ans": "World’s first ever official airmail flight",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Hindi: Q4. 18 फरवरी 1911 को हेनरी पेक्वेट ने हंबर-सोमर विमान से 6,500 पत्र लेकर प्रयागराज से नैनी तक की यात्रा 13 मिनट से भी कम समय में पूरी की थी। वर्ष 2011 में इस ऐतिहासिक घटना की शताब्दी के उपलक्ष्य में भारतीय डाक ने मूल पोस्टकार्ड और एक स्मारक शीट जारी की थी। इस यात्रा के नाम कौन-सी अनूठी वैश्विक उपलब्धि दर्ज है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This stamp, issued in 2017, showcases a textile tradition whose name originates from the Persian words meaning “gold” and “sewing”. Which GI tagged embroidery is this, with Lucknow and Bareilly being two of its most renowned centers?",
+   "ans": "Zardozi",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Stamp image on slide. Hindi: Q5. वर्ष 2017 में जारी यह डाक टिकट एक ऐसी वस्त्र परंपरा को दर्शाता है, जिसका नाम फ़ारसी भाषा के ‘सोना’ और ‘सिलाई’ अर्थ वाले शब्दों से उत्पन्न हुआ है। यह कौन-सी GI टैग प्राप्त कढ़ाई कला है, जिसके दो प्रमुख केंद्र लखनऊ और बरेली हैं?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Shriram Bhikaji Velankar was a Sanskrit scholar and an Indian Government official who entered the Post and Telegraph department in 1940. On 15th August 1972, he helped introduce something special with respect to Indian political geography. What system is he known for devising?",
+   "ans": "PIN Codes – he is known as the Father of the PIN Code System",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Hindi: Q6. श्रीराम भिकाजी वेलणकर एक संस्कृत विद्वान और भारत सरकार के अधिकारी थे, जो 1940 में डाक और तार विभाग (पोस्ट एंड टेलीग्राफ डिपार्टमेंट) से जुड़े। 15 अगस्त 1972 को, उन्होंने भारतीय राजनीतिक भूगोल के संदर्भ में एक विशेष चीज़ शुरू करने में मदद की। वे किस प्रणाली के लिए जाने जाते हैं?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "The __________ Anchal was a historical postal service which was began in 1729, and derived its name from the Greek word Angelos meaning messenger. First issued in 1989, fill in the blanks with a princely state whose emblem can be seen here.",
+   "ans": "Travancore",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Stamp image on slide. Hindi: Q7. _________ अंचल एक ऐतिहासिक डाक सेवा थी, जिसकी शुरुआत वर्ष 1729 में हुई थी। इसका नाम ग्रीक भाषा के शब्द ‘एंजेलोस’ से लिया गया था, जिसका अर्थ ‘संदेशवाहक’ है। वर्ष 1989 में पहली बार जारी इस डाक टिकट पर अंकित राजचिह्न किस रियासत का है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "India In Triangles is a book by Shruthi Rao and Meera Iyer which sheds light on a grand Indian project undertaken in the 19th century by Lt. Colonel William Lambton, who was succeeded by Sir George Everest in 1823. Which project was this?",
+   "ans": "The Great Trigonometrical Survey of India",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Hindi: Q8. श्रुति राव और मीरा अय्यर द्वारा लिखित पुस्तक ‘इंडिया इन ट्रायंगल्स’ भारत की एक महत्वाकांक्षी परियोजना पर प्रकाश डालती है, जिसकी शुरुआत 19वीं शताब्दी में लेफ्टिनेंट कर्नल विलियम लैम्बटन ने की थी। वर्ष 1823 में सर जॉर्ज एवरेस्ट ने इस परियोजना का नेतृत्व संभाला। यह कौन-सी परियोजना थी?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This stamp shows Jamsetji Tata, Swami Vivekananda, Krishnaraja Wodeyar IV, Burjoji Padshah, Morris Travers, C. V. Raman, Homi Bhabha, Satish Dhawan, G. N. Ramachandran. For the centenary of which premier educational and research institution was it issued?",
+   "ans": "Indian Institute of Science",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Stamp image on slide. Hindi: Q9. इस डाक टिकट पर जमशेदजी टाटा, स्वामी विवेकानंद, कृष्णराज वोडेयार चतुर्थ, बुर्जोजी पादशाह, मॉरिस ट्रैवर्स, सी. वी. रमन, होमी भाभा, सतीश धवन और जी. एन. रामचंद्रन दिखाई देते हैं। यह किस प्रमुख शैक्षणिक और अनुसंधान संस्थान की शताब्दी के अवसर पर जारी किया गया था?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This organisation was established on 1st October 1926 on the recommendation of the Lee Commission, under the chairmanship of Sir Ross Barker. In 1947, Sardar Vallabhbhai Patel referred to it as the “steel frame of India”. Which constitutional body is this, headquartered at Dholpur House, Shahjahan Road, New Delhi?",
+   "ans": "Union Public Services Commission (UPSC)",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Hindi: Q10. ली आयोग की सिफारिश पर 1 अक्टूबर 1926 को सर रॉस बार्कर की अध्यक्षता में इस संस्था की स्थापना हुई थी। वर्ष 1947 में सरदार वल्लभभाई पटेल ने इसे ‘भारत का इस्पाती ढाँचा’ बताकर संबोधित किया था। यह कौन-सी संवैधानिक संस्था है, जिसका मुख्यालय नई दिल्ली के शाहजहाँ रोड स्थित धौलपुर हाउस में है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Which iconic educational institution was commemorated with this stamp on its 125th anniversary?",
+   "ans": "Scindia School, Gwalior",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Stamp image on slide. Hindi: Q11. किस प्रतिष्ठित शिक्षण संस्थान की 125वीं वर्षगांठ पर यह डाक टिकट जारी करके उसे सम्मानित किया गया?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 56 of the Yuva Bharat deck (images not extracted)",
+   "ans": "Karnataka",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: Connect these stamps to an Indian State.. Hindi: Q4. इन चित्रों को भारत के किस राज्य से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 60 of the Yuva Bharat deck (images not extracted)",
+   "ans": "The United Nations",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: With which famous organisation, that was founded in 1945, would you connect these stamps?. Hindi: Q2. इन डाक टिकटों को वर्ष 1945 में स्थापित किस प्रसिद्ध संगठन से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 64 of the Yuva Bharat deck (images not extracted)",
+   "ans": "1951 Asian Games",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: Connect these images to the 1st edition of a multisport event held in 1951.. Hindi: Q3. इन चित्रों को 1950 के दशक में आयोजित किस बहु-खेल प्रतियोगिता के प्रथम संस्करण से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 68 of the Yuva Bharat deck (images not extracted)",
+   "ans": "Archaeological Survey of India (ASI)",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: Connect these images to an organization established in 1861.. Hindi: Q4. इन चित्रों को वर्ष 1861 में स्थापित किस संस्था से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 72 of the Yuva Bharat deck (images not extracted)",
+   "ans": "Rabindranath Tagore",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: With which Indian personality would you connect these?. Hindi: Q5. इन चित्रों को किस भारतीय व्यक्तित्व से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 76 of the Yuva Bharat deck (images not extracted)",
+   "ans": "Sarnath",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: With which UNESCO World Heritage Site would you connect these?. Hindi: Q6. इन चित्रों को यूनेस्को के किस विश्व धरोहर स्थल से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 80 of the Yuva Bharat deck (images not extracted)",
+   "ans": "Madhya Pradesh",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: With which Indian state would you connect these?. Hindi: Q7. इन चित्रों को भारत के किस राज्य से जोड़ेंगे?"
+ },
+ {
+  "fmt": "connect",
+  "f": {
+   "items": "Stamp images, see slide 84 of the Yuva Bharat deck (images not extracted)",
+   "ans": "Girl Guide Movement",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Prompt: Connect these to a worldwide movement.. Hindi: Q8. इन्हें किस वैश्विक आंदोलन से जोड़ेंगे?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "With which “architect” would you associate the government’s 2023 scheme to provide support to traditional artisans and craftspeople engaged in manual and tool-based work? India Post supports this scheme by using its postal network to deliver modern toolkits to artisans across the country.",
+   "ans": "Vishwakarma",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q1. वर्ष 2023 में शुरू की गई सरकार की इस योजना का उद्देश्य हाथों और औज़ारों से काम करने वाले पारंपरिक कारीगरों एवं शिल्पकारों को सहायता प्रदान करना है। भारतीय डाक अपने डाक नेटवर्क के माध्यम से देशभर के कारीगरों तक आधुनिक औज़ारों के किट पहुँचाकर इस योजना में सहयोग करता है। आप इस योजना को किस ‘वास्तुकार’ से जोड़ेंगे?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This India Post scholarship scheme Rs. 6000 per year to students in classes 6-9 who pursue philately. Launched in 2017, it is named after a famous Indian philosopher and political leader who is best known for formulating Integral Humanism. What is this scheme called?",
+   "ans": "Deen Dayal SPARSH Yojana",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q2. भारतीय डाक की इस छात्रवृत्ति योजना के तहत डाक टिकट संग्रह (फिलेटली) में रुचि रखने वाले कक्षा 6 से 9 के विद्यार्थियों को प्रतिवर्ष ₹6,000 की छात्रवृत्ति दी जाती है। वर्ष 2017 में शुरू हुई इस योजना का नाम एक प्रसिद्ध भारतीय दार्शनिक एवं राजनीतिक नेता के नाम पर रखा गया है, जो ‘एकात्म मानववाद’ के प्रतिपादन के लिए जाने जाते हैं। इस योजना का नाम क्या है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This service traces its root to a postal boat service that began in 1953 and was formally relaunched in August 2011. With its PIN as 190001, India’s only floating post office is situated in which “lake lake”?",
+   "ans": "Dal Lake",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q3. इस सेवा की शुरुआत वर्ष 1953 में एक नौका डाक सेवा के रूप में हुई थी। अगस्त 2011 में इसे लकड़ी की एक पारंपरिक हाउसबोट में औपचारिक रूप से पुनः शुरू किया गया। 190001 पिन कोड वाला भारत का एकमात्र तैरता डाकघर किस ‘झील झील’ में स्थित है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Built by India Post in collaboration with IIT Hyderabad and ISRO, this service maps location down to a roughly 4m x 4m grid cell. It encodes GPS Latitude & Longitude into a 10-character alphanumeric code which can be shared or stored without needing an active lookup. Which system is this, helpful in last mile deliveries and during disaster response?",
+   "ans": "DIGIPIN",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q4. भारतीय डाक द्वारा IIT  हैदराबाद और ISRO के सहयोग से विकसित यह प्रणाली किसी स्थान की पहचान लगभग 4 × 4 मीटर के क्षेत्र तक करती है। यह GPS के अक्षांश और देशांतर को 10 अक्षरों एवं अंकों वाले कोड में बदलती है, जिसे बिना ऑनलाइन खोज के साझा या संग्रहीत किया जा सकता है। अंतिम छोर तक डाक पहुँचाने और आपदा के समय राहत कार्यों में सहायक यह कौन-सी प्रणाली है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Seen here is the traditional game of Sagol Kangjei. This game is said to have been played by the gods Marjing and Thangjing. One of the oldest sports in the world, it is said to be the predecessor of Polo. In which state of India did this sport originate? India Post celebrated this sport by issuing a stamp in 2014.",
+   "ans": "Manipur",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q5. यहाँ ‘सगोल कांगजेई’ नामक पारंपरिक खेल को दर्शाया गया है। यह खेल मारजिंग और थांगजिंग नामक देवताओं द्वारा खेला जाता था। विश्व के सबसे प्राचीन खेलों में से एक, इसे आधुनिक पोलो का पूर्ववर्ती रूप माना जाता है। भारतीय डाक ने वर्ष 2014 में इस खेल के सम्मान में एक डाक टिकट जारी किया था। इस खेल की उत्पत्ति भारत के किस राज्य में हुई थी?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Opened in 2018, this bank operated under the Ministry of Communications and is wholly owned by the Government of India. In August 2025, it crossed more than 12 crore customers and ₹20,000 crore deposits. Which bank is this, providing facilities like zero balance banking and other doorstep services through India Post?",
+   "ans": "India Post Payments Bank",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q6. वर्ष 2018 में स्थापित यह बैंक संचार मंत्रालय के अधीन कार्य करता है और पूर्णतः भारत सरकार के स्वामित्व में है। अगस्त 2025 में इसके ग्राहकों की संख्या 12 करोड़ और जमा राशि ₹20,000 करोड़ के पार पहुँच गई थी। यह कौन-सा बैंक है, जो भारतीय डाक के माध्यम से शून्य शेष राशि वाले खाते और घर बैठे बैंकिंग सेवाएँ प्रदान करता है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "One of the exponents of the Lucknow Gharana, he was awarded the Sangeet Natak Akademi Award in 1957. The paternal uncle of Pandit Birju Maharaj, he also choreographed movies like Mughal-e-Azam (1960) and Pakeezah (1972). Who is this Indian classical dancer, who was commemorated in a 2001 stamp by India Post?",
+   "ans": "Lachhu Maharaj",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q7. लखनऊ घराने के प्रमुख नृत्य कलाकारों में से एक, इन्हें वर्ष 1957 में संगीत नाटक अकादमी पुरस्कार से सम्मानित किया गया था। पंडित बिरजू महाराज के चाचा रहे इस कलाकार ने ‘मुग़ल-ए-आज़म’ (1960) और ‘पाकीज़ा’ (1972) जैसी फिल्मों का नृत्य निर्देशन भी किया था। यह कौन-से भारतीय शास्त्रीय नर्तक थे, जिनके सम्मान में भारतीय डाक ने वर्ष 2001 में एक डाक टिकट जारी किया था?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Seen here is the very first aircraft ever flown by the Indian Air Force, which launched its operational history on 1st April 1933 at Drigh Road, Karachi. Which aircraft? It was also seen on a stamp issued by the India Post celebrating the platinum jubilee of IAF.",
+   "ans": "Wapiti",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q8. वीडियो में भारतीय वायु सेना द्वारा उड़ाया गया पहला विमान दिखाया गया है, जिसके साथ 1 अप्रैल 1933 को कराची के ड्रिघ रोड में वायु सेना के परिचालन इतिहास की शुरुआत हुई थी। भारतीय वायु सेना की 75वीं वर्षगाँठ के उपलक्ष्य में भारतीय डाक द्वारा जारी एक डाक टिकट पर भी इस विमान को दर्शाया गया था। यह कौन-सा विमान है?"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "Famous for movies like Anand (1971) and Gol Maal (1979), this Indian director is considered to be one of the greatest film makers of Indian cinema. A pioneer of the “middle cinema” and renowned for making social films, he was honoured by India post in a stamp issued in 2013 as a part of its 100 Years of Indian Cinema series. Identify.",
+   "ans": "Hrishikesh Mukherjee",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q9. ‘आनंद’ (1971) और ‘गोल माल’ (1979) जैसी फिल्मों के लिए प्रसिद्ध इन निर्देशक को भारतीय सिनेमा के महानतम फिल्म निर्माताओं में से एक माना जाता है। ‘मध्यवर्ती सिनेमा’ के अग्रदूत और सामाजिक विषयों पर फिल्में बनाने के लिए प्रसिद्ध इस निर्देशक के सम्मान में भारतीय डाक ने वर्ष 2013 में ‘भारतीय सिनेमा के 100 वर्ष’ श्रृंखला के अंतर्गत एक डाक टिकट जारी किया था। इनकी पहचान करें।"
+ },
+ {
+  "fmt": "pounce",
+  "f": {
+   "q": "This Himalayan pheasant is known as Daangeer in Kashmir, Phulgar in Chamba, Jujurana in Kullu, and is also the state bird of Himachal Pradesh. Which bird is this, whose name originates due to its blue horns, which have a similar resemblance to those of the mythological Greek god Pan?",
+   "ans": "Western Tragopan",
+   "alt": ""
+  },
+  "topic": "Philately",
+  "df": "Medium",
+  "st": "Approved",
+  "src": "Yuva Bharat Postal Quiz, National Finals (22 Dec 2026)",
+  "notes": "Audio/visual clue on slide. Hindi: Q3. हिमालयी तीतर की इस प्रजाति को कश्मीर में ‘डांगीर’, चंबा में ‘फुलगर’ और कुल्लू में ‘जुजुराना’ के नाम से जाना जाता है। यह हिमाचल प्रदेश का राजकीय पक्षी भी है। यह कौन-सा पक्षी है, जिसका नाम इसके नीले सींगों के आधार पर रखा गया है, जो यूनानी पौराणिक कथाओं के देवता ‘पैन’ (Pan) के सींगों से मिलते-जुलते हैं? Numbered Q3 on the slide, likely Q10."
+ }
+]
