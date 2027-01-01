@@ -5,29 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>XM Content Studio</title>
 <link rel="icon" type="image/png" href="logo.png">
+<script>try{var t=localStorage.getItem("xm-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <section class="login" id="auth" hidden>
+<button type="button" class="btn sm theme-btn" data-a="theme">◐ Theme</button>
 <img src="logo.png" alt="Xpress Minds">
 <h1>XM Content Studio</h1>
-<p class="note">Sign in with your invited email. We will send you a one-time link.</p>
-<div class="row"><label for="em">Email</label><input id="em" type="email" autocomplete="email"></div>
-<button class="btn pri" id="go">Email me a sign-in link</button>
-<p class="note" id="amsg" style="margin-top:12px"></p>
+<form id="loginForm">
+<div class="row"><label for="em">Email</label><input id="em" type="email" autocomplete="username"></div>
+<div class="row"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"></div>
+<button class="btn pri" type="submit" style="width:100%">Sign in</button>
+</form>
+<p style="margin:10px 0 0"><button type="button" class="btn sm" data-a="forgot">Forgot password</button></p>
+<hr>
+<p class="note">First time here? Your admin has invited you. Get a link by email, open it, and create your password.</p>
+<button type="button" class="btn" data-a="sendlink">Email me an activation link</button>
+<p class="note" id="amsg" style="margin-top:12px" role="status"></p>
+</section>
+<section class="login" id="setpw" hidden>
+<button type="button" class="btn sm theme-btn" data-a="theme">◐ Theme</button>
+<img src="logo.png" alt="Xpress Minds">
+<h1>Create your password</h1>
+<p class="note">Use at least 8 characters. From now on you will sign in with your email and this password.</p>
+<form id="setpwForm">
+<div class="row"><label for="sp1">New password</label><input id="sp1" type="password" autocomplete="new-password"></div>
+<div class="row"><label for="sp2">Repeat it</label><input id="sp2" type="password" autocomplete="new-password"></div>
+<button class="btn pri" type="submit" style="width:100%">Save password and continue</button>
+</form>
+<p style="margin:12px 0 0"><button type="button" class="btn sm" data-a="out">Sign out</button></p>
 </section>
 <section class="login" id="noaccess" hidden>
 <img src="logo.png" alt="Xpress Minds">
 <h1>No access yet</h1>
 <p class="note">Your email is not on the team list. Ask an admin to invite you, then sign in again.</p>
-<button class="btn" data-a="out">Sign out</button>
+<button type="button" class="btn" data-a="out">Sign out</button>
 </section>
 <div id="app" hidden>
 <header class="top">
 <div class="brand"><img src="logo.png" alt=""><span>XM <em>Content Studio</em></span></div>
 <nav id="nav" aria-label="Main"></nav>
-<div class="user"><span id="who"></span><button class="btn sm" data-a="out">Sign out</button></div>
+<div class="user"><span id="who"></span><button type="button" class="btn sm" data-a="theme">◐ Theme</button><button type="button" class="btn sm" data-a="pwmodal">Password</button><button type="button" class="btn sm" data-a="out">Sign out</button></div>
 </header>
 <main id="main"></main>
 </div>
